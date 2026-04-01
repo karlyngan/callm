@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "callm"
+version = "0.2.0"
+description = "Unified LLM calling manager with prompt management - 统一的大语言模型调用管理器"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "TuJian Team", email = "your-email@example.com"}
+]
+keywords = ["llm", "openai", "qwen", "ai", "nlp", "prompt", "callm"]
+
+dependencies = [
+    "openai>=1.0.0",
+    "pyyaml>=6.0",
+    "tenacity>=8.0.0",
+    "jinja2>=3.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+    "black>=23.0.0",
+    "flake8>=6.0.0",
+]
+rich = [
+    "rich>=13.0.0",
+]
+cli = [
+    "click>=8.0.0",
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+callm = "callm.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/karlyngan/callm"
+Documentation = "https://github.com/karlyngan/callm/blob/main/README.md"
+Repository = "https://github.com/karlyngan/callm"
+
+[tool.setuptools.packages.find]
+include = ["callm*"]
+
+[tool.black]
+line-length = 100
+target-version = ['py38', 'py39', 'py310', 'py311']
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]

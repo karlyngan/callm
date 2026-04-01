@@ -1,0 +1,16 @@
+# Include package data
+include README.md
+include LICENSE
+include requirements.txt
+
+# Include configs
+recursive-include configs *.yaml
+recursive-include configs *.yaml.template
+
+# Include examples
+recursive-include examples *.py
+
+# Exclude unnecessary files
+global-exclude __pycache__
+global-exclude *.py[co]
+global-exclude .DS_Store

@@ -1,0 +1,22 @@
+# callm API密钥配置模板
+# 复制此文件为 key_config.yaml 并填入您的API密钥
+# cp key_config.yaml.example key_config.yaml
+
+# 阿里云DashScope (Qwen系列)
+dashcode:
+  api_key: "YOUR_DASHSCOPE_API_KEY"
+  base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+
+# 本地Ollama
+ollama:
+  api_key: "not-required"
+  base_url: "http://localhost:11434/v1"
+
+# OpenAI官方
+openai:
+  api_key: "YOUR_OPENAI_API_KEY"
+  base_url: "https://api.openai.com/v1"
+
+# 提示：您也可以通过环境变量设置API密钥
+# export DASHSCOPE_API_KEY="your-key-here"
+# export OPENAI_API_KEY="your-key-here"

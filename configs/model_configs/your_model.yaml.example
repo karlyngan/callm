@@ -1,0 +1,9 @@
+framework: "openai"
+device: "cuda"
+mode: "chat"
+model:
+  name: "your-model-name"       # e.g. qwen-plus, gpt-4o, deepseek-chat
+provider: "your-provider"       # e.g. dashscope, openai, deepseek
+params:
+  max_tokens: 8192
+  temperature: 0.2
